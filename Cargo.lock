@@ -2041,7 +2041,7 @@ dependencies = [
  "parking_lot",
  "rand 0.10.0",
  "resolv-conf",
- "smallvec",
+ "smallvec 1.16.7",
  "system-configuration 0.7.0",
  "thiserror 2.0.19",
  "tokio",
@@ -2172,7 +2172,7 @@ dependencies = [
  "itoa",
  "pin-project-lite",
  "pin-utils",
- "smallvec",
+ "smallvec 1.16.7",
  "tokio",
  "want",
 ]
@@ -2289,7 +2289,7 @@ dependencies = [
  "icu_normalizer_data",
  "icu_properties",
  "icu_provider",
- "smallvec",
+ "smallvec 1.16.7",
  "utf16_iter",
  "utf8_iter",
  "write16",
@@ -2374,7 +2374,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "686f825264d630750a544639377bae737628043f20d38bbc029e8f29ea968a7e"
 dependencies = [
  "idna_adapter",
- "smallvec",
+ "smallvec 1.16.7",
  "utf8_iter",
 ]
 
@@ -2941,7 +2941,7 @@ dependencies = [
  "libp2p-core",
  "libp2p-identity",
  "parking_lot",
- "smallvec",
+ "smallvec 2.0.0",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -2963,7 +2963,7 @@ dependencies = [
  "prost",
  "prost-codec",
  "rand 0.8.6",
- "smallvec",
+ "smallvec 2.0.0",
  "thiserror 2.0.19",
  "tracing",
 ]
@@ -3017,7 +3017,7 @@ dependencies = [
  "libp2p-swarm-test",
  "prost",
  "prost-codec",
- "smallvec",
+ "smallvec 2.0.0",
  "thiserror 2.0.19",
  "tokio",
  "tracing",
@@ -3075,7 +3075,7 @@ dependencies = [
  "rand 0.8.6",
  "serde",
  "sha2 0.10.9",
- "smallvec",
+ "smallvec 2.0.0",
  "thiserror 2.0.19",
  "tokio",
  "tracing",
@@ -3096,7 +3096,7 @@ dependencies = [
  "libp2p-swarm",
  "libp2p-swarm-test",
  "rand 0.8.6",
- "smallvec",
+ "smallvec 2.0.0",
  "socket2 0.6.5",
  "tokio",
  "tracing",
@@ -3155,7 +3155,7 @@ dependencies = [
  "parking_lot",
  "quickcheck-ext",
  "rand 0.8.6",
- "smallvec",
+ "smallvec 2.0.0",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -3388,7 +3388,7 @@ dependencies = [
  "rand 0.8.6",
  "serde",
  "serde_json",
- "smallvec",
+ "smallvec 2.0.0",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -3450,7 +3450,7 @@ dependencies = [
  "multistream-select",
  "quickcheck-ext",
  "rand 0.8.6",
- "smallvec",
+ "smallvec 2.0.0",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -3979,7 +3979,7 @@ dependencies = [
  "parking_lot",
  "portable-atomic",
  "rustc_version",
- "smallvec",
+ "smallvec 1.16.7",
  "tagptr",
  "thiserror 1.0.69",
  "uuid",
@@ -4046,7 +4046,7 @@ dependencies = [
  "pin-project",
  "quickcheck-ext",
  "rw-stream-sink",
- "smallvec",
+ "smallvec 2.0.0",
  "tokio",
  "tokio-util",
  "tracing",
@@ -4429,7 +4429,7 @@ dependencies = [
  "cfg-if",
  "libc",
  "redox_syscall",
- "smallvec",
+ "smallvec 1.16.7",
  "windows-link 0.2.1",
 ]
 
@@ -5872,9 +5872,15 @@ dependencies = [
 
 [[package]]
 name = "smallvec"
-version = "1.15.2"
+version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8ed6a63f02c8539c91a8685a86f4099661ba3da017932f6ebbea6de3f0fa7c90"
+checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
+
+[[package]]
+name = "smallvec"
+version = "2.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "67e30a71d94fb456138fe66a47afec4a944113e0ae911e6f58237c089ed39915"
 
 [[package]]
 name = "smol_str"
@@ -6594,7 +6600,7 @@ checksum = "adbc64cba7137545b8044cb1fe9814f7aacf3c6b5f9b45be8bb5db538befdb26"
 dependencies = [
  "js-sys",
  "opentelemetry",
- "smallvec",
+ "smallvec 1.16.7",
  "tracing",
  "tracing-core",
  "tracing-log",
@@ -6613,7 +6619,7 @@ dependencies = [
  "once_cell",
  "regex-automata",
  "sharded-slab",
- "smallvec",
+ "smallvec 1.16.7",
  "thread_local",
  "tracing",
  "tracing-core",
