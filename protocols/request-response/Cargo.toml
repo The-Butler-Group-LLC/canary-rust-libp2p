@@ -32,7 +32,7 @@ anyhow = "1.0"
 tokio = { workspace = true, features = ["macros", "rt-multi-thread", "time"] }
 rand = { workspace = true }
 libp2p-swarm-test = { path = "../../swarm-test" }
-futures_ringbuf = "0.4"
+futures_ringbuf = "0.5"
 serde = { version = "1.0", features = ["derive"] }
 tracing-subscriber = { workspace = true, features = ["env-filter"] }
 
